@@ -2,14 +2,14 @@
 
 ****Task assignment & possible responsibilities 
 
-**Features**
+# **Features**
 * New account creation, login, and guest/demo login
 * Stories
 * Commenting on stories
 * Follows * and feed
 * Likes * / ratings
 
-**Roles:**
+# **Roles:**
 Adam F:  How Everything is formatted 
 * HTML
 * CSS ( Styling, animations, features ) 
