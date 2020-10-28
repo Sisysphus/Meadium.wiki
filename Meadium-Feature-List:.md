@@ -29,7 +29,7 @@ Phil + Ivan:
 - comments  
 - Dark Mode
 
-**Types of articles:**
+# **Types of articles:**
 
 Home mead makers
 * Informational: Recipes, Guides 
@@ -43,7 +43,7 @@ Modela Mead
 Ex : How many “INSERT BRAND Name ” mead is too much ? 
 
 
-**User Features:**
+# **User Features:**
 * Star/Like an article
 * Comment on an article
 * User profile on article writer 
