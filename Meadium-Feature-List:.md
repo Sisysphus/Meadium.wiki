@@ -1,6 +1,6 @@
-Welcome to the Meadium wiki!
+# Welcome to the Meadium wiki!
 
-Task assignment & possible responsibilities 
+****Task assignment & possible responsibilities 
 
 **Features**
 * New account creation, login, and guest/demo login
