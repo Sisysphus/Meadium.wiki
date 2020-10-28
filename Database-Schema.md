@@ -23,7 +23,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
+| `body`               | text      | not null                       |
 | `authorId`           | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
@@ -33,8 +33,10 @@
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Cheers` association
 - Sequelize `hasMany` `Comments` association
+- Sequelize `hasMany` `Pins` association
 - Sequelize `belongsToMany` `Users` through `Cheers` as `CheeredUsers` association
 - Sequelize `belongsToMany` `Users` through `Comments` as `UserComments` association
+- Sequelize `belongsToMany` `Users` through `Pins` as `UserPins` association
 
 ## `Cheers`
 
@@ -64,7 +66,7 @@ on `[storyId, userId]` adds it for us.
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `comment`            | string    | not null                       |
+| `comment`            | text(500) | not null                       |
 | `commenterId`        | integer   | not null, indexed, foreign key |
 | `commentedOnId`      | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
