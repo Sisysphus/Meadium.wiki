@@ -1,8 +1,8 @@
 Welcome to the express-project-planning-example wiki!
 
-This example will be based off of Twitter.
+This example will be based off of Medium.
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Meadium, a Medium clone, is a social media application that allows users to publicly share text stories that can be viewed, liked, and commented on by other users, as well as pinned by the user.
 
 Feature List
 ***
