@@ -1,4 +1,4 @@
-Welcome to the express-project-planning-example wiki!
+Welcome to the Meadium wiki!
 
 This example will be based off of Medium.
 
