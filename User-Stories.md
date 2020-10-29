@@ -57,7 +57,7 @@
 
 ### Acceptance Criteria
 1. Given that I am a user signed-in
-   * When Im on the “/users/:id” route
+   * When Im on the “/users/name” route
    * Then it should be the users page.
 2. When I refresh the page
    * Then I will still be logged in.
