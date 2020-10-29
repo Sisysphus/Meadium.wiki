@@ -1,3 +1,5 @@
+![db_schema_image](https://github.com/Sisysphus/Meadium/blob/main/db_schema_screenshot.png)
+
 ## `Users`
 
 | column name       | data type | details                   |
