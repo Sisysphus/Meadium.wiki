@@ -67,16 +67,16 @@
 ##### As a logged-in user, I want to be able to give cheers, so that I can convey my appreciation for a story to all other users.
 ### Questions
 * Will non-registered users be able to give Cheers?
-     * No, only registered users will be able to give cheers.
+    * No, only registered users will be able to give cheers.
 * What route should be used when giving Cheers to a Story?
-     * The Story route “/stories/:id” will be used.
+    * The Story route “/stories/:id” will be used.
 ### Acceptance Criteria
-Given that I am a user not signed up
-        * When trying to give Cheers
-        * Then you will be redirected to the “/signup” route.
+1. Given that I am a user not signed up
+    * When trying to give Cheers
+    * Then you will be redirected to the “/signup” route.
 2. Given that I am a logged-in user
-        * When I try to give Cheers
-        * Then the Stories Cheers will be increased by 1.
+    * When I try to give Cheers
+    * Then the Stories Cheers will be increased by 1.
 
 # Take back Cheers
 ##### As a logged-in user, I want to be able to take back cheers, for any reason.
