@@ -9,7 +9,7 @@ Feature List
 List of features needed for the minimum viable product, MVP
 
 
-User Stories and Acceptance Criteria
+# [User Stories and Acceptance Criteria](https://github.com/Sisysphus/Meadium/wiki/User-Stories)
 ***
 List of user stories for each feature and their respective acceptance criteria
 
