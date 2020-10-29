@@ -4,7 +4,7 @@ This example will be based off of [Medium](https://medium.com/)
 
 Meadium, a [Medium](https://medium.com/) clone, is a social media application that allows users to publicly share text stories that can be viewed, liked, and commented on by other users, as well as pinned by the user.
 
-Feature List
+## [Feature List](https://github.com/Sisysphus/Meadium/wiki/Meadium-Feature-List:)
 List of features needed for the minimum viable product, MVP
 ***
 
