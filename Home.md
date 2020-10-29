@@ -2,7 +2,7 @@ Welcome to the Meadium wiki!
 
 This example will be based off of [Medium](https://medium.com/)
 
-Meadium, a Medium clone, is a social media application that allows users to publicly share text stories that can be viewed, liked, and commented on by other users, as well as pinned by the user.
+Meadium, a [Medium](https://medium.com/) clone, is a social media application that allows users to publicly share text stories that can be viewed, liked, and commented on by other users, as well as pinned by the user.
 
 Feature List
 ***
