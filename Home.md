@@ -13,7 +13,8 @@ List of features needed for the minimum viable product, MVP
 List of user stories for each feature and their respective acceptance criteria
 ***
 
-[Database Schema](https://github.com/appacademy-starters/express-project-planning-example/wiki/Database-Schema)
+## [Database Schema](https://github.com/appacademy-starters/express-project-planning-example/wiki/Database-Schema)
+Schema of the PostgresQL database
 
 ***
 Schema of the postgres database
