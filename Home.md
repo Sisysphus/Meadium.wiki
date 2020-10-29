@@ -15,9 +15,7 @@ List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/appacademy-starters/express-project-planning-example/wiki/Database-Schema)
 Schema of the PostgresQL database
-
 ***
-Schema of the postgres database
 
 API Documentation
 ***
