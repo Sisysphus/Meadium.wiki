@@ -33,4 +33,4 @@
 * Users can search for other users through text to see that user's profile
 ## 9. Bonus - Rating System 
 * Rating system based on strength of alcohols
-* * Seltzer -> everclear
+* Seltzer -> everclear
