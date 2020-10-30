@@ -80,7 +80,7 @@ on `[storyId, userId]` adds it for us.
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Stories` association
 
-## `Pinned`
+## `Hungover` (Formerly Pinned)
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
