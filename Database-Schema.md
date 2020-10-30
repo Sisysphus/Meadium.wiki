@@ -23,12 +23,13 @@
 ## `Stories`
 
 | column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `body`               | text      | not null                       |
-| `authorId`           | integer   | not null, indexed, foreign key |
-| `createdAt`          | datetime  | not null                       |
-| `updatedAt`          | datetime  | not null                       |
+|:---------------------|:----------:|:-------------------------------|
+| `id`                 | integer    | not null, primary key          |
+| `title`              | string(100)| not null                       |
+| `body`               | text       | not null                       |
+| `authorId`           | integer    | not null, indexed, foreign key |
+| `createdAt`          | datetime   | not null                       |
+| `updatedAt`          | datetime   | not null                       |
 
 - `authorId` references `Users` table
 - index on `authorId`
