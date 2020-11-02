@@ -44,10 +44,14 @@ Ex : How many “INSERT BRAND Name ” mead is too much ?
 
 
 # **User Features:**
+* Login/register 
 * Star/Like an article
 * Comment on an article
+* Bookmark / Save article/writer
+* Dark mode
+* Ability for a user to write an article
+
 * User profile on article writer 
 * Link to user profile
-* Bookmark / Save article/writer
 * Socials of writer
-* Login/register 
+
